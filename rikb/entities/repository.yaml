@@ -1,0 +1,23 @@
+---
+id: REPO-001
+type: repository
+name: terraform_epstein_island_vpc
+purpose: The README introduction mentions infrastructure, Terraform, shell tooling.
+repository_type:
+  - infrastructure as code
+languages_by_file_extension:
+  Terraform: 11
+  Markdown: 1
+  Shell: 1
+source_commit: c58158868942ba7085c0601fe45dd32dcc45477a
+confidence: High for source presence
+evidence:
+  - EVID-001
+  - EVID-002
+  - EVID-003
+  - EVID-004
+  - EVID-005
+unverified:
+  - Runtime configuration
+  - Deployed services
+  - Operational maturity
